@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Факультет фізичного виховання</title>
+    <link rel="shortcut icon" href="./image/favicon.ico" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <header>
+        <a href="./index.html">
+            <img src="./image/logo.png" alt="Логотип ЗНУ" width="64" height="64">
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Головна</a></li>
+                <li><a href="./news.html">Новини</a></li>
+                <li><a href="./education.html">Навчання</a></li>
+                <li><a href="./contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+<main>
+    <h1>Контакти</h1>
+    <h2>Форма зворотного зв'язку</h2>
+
+    <form class="contact-form">
+
+        <label for="name">Ім'я</label>
+        <input type="text" id="name" name="name"
+               placeholder="Ваше ім'я" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email"
+               placeholder="Ваш email" required>
+
+        <label for="subject">Тема звернення</label>
+        <select id="subject" name="subject">
+            <option>Загальне питання</option>
+            <option>Навчання</option>
+            <option>Спортивні заходи</option>
+            <option>Інше</option>
+        </select>
+
+        <label for="message">Повідомлення</label>
+        <textarea id="message" name="message"
+                  rows="6"
+                  placeholder="Ваше повідомлення"
+                  required></textarea>
+
+        <button type="submit">Надіслати</button>
+
+    </form>
+</main>
+    <footer>
+        <p>&copy; 2026 Запорізький національний університет</p>
+    </footer>
+
+</body>
+</html>
